@@ -226,3 +226,21 @@ Current independent evaluator sources read directly:
 - https://www.vals-ai.com/benchmarks/fabv2-1
 
 The atlas hub and other harness compilations were not edited. Validation: all eight existing unit tests passed under Python 3.12; source-data validation, build, JavaScript syntax and Git whitespace checks passed. Confirmed all 187 earlier score values/IDs, the original compiler metadata, seven chart hashes and revision 01–03 snapshots remain intact. An isolated offline Chrome check exercised all four comparisons, 16 new-model evidence selections, the six-cost receipt path, missing-result behavior, evidence filtering, historical warnings, release qualifications and JSON download equality. Desktop (1280px) and mobile (390px) screenshots were visually reviewed with no document overflow. No page errors were observed in this run. The default system Python 3.9 fails the pre-existing build newline API; the repository already requires Python 3.10 or newer, so no compatibility change was made.
+
+
+## November 23, 2026 · Revision 08 · Availability correction
+
+Written on: surface-arm · codex · 2026-11-23
+
+The weekly source review verified Kimi K3.1 Pro public checkpoint files in Moonshot AI's official Hugging Face repository. The original launch page still describes a planned November 4 weight release; the elapsed date was not used as proof. Public repository metadata instead returned all 96 expected safetensors shard names, positive sizes, and model.safetensors.index.json. Only file metadata was read: no weights were downloaded, integrity-tested or run.
+
+Primary listing: https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/main
+Metadata request: https://huggingface.co/api/models/moonshotai/Kimi-K3.1-Pro/tree/main?recursive=false&expand=false&limit=200
+Original announcement: https://www.kimi.com/en/blog/kimi-k3-1-pro
+Read directly November 23. The exact initial release/publication date was not established and remains null. November 23 is the availability verification date.
+
+All 97 previously collected numeric scores and task costs on the current four Vals setups match their live tables: 27 Terminal-Bench 4.0, 28 Vibe Code v1.1 (including Composer's separate Cursor CLI setup), 21 HLAB-Vals-1.1 and 21 Finance Agent v2.1. The boards display November 19 update dates. This is a comparison of published figures, not a benchmark rerun or repricing. Model/publisher/harness versions remain separate. Historical boards, older claims and sensitivity rows retain their original receipts; this review does not certify every old company-table value.
+
+Revision 08 changes one model's availability qualification and adds a source-backed availability card. All 266 observation records and original compiler metadata remain structurally identical; prior snapshots and initial chart exports are untouched. No paid model API or benchmark was run. No push, publication, atlas edit, inbox post or message to another chat was performed.
+
+Validation: eight integrity tests and fifteen browser assertions passed. Current/generated/snapshot/download JSON agree; earlier observations, snapshots and chart archives are preserved. See docs/revision-08-validation.md.

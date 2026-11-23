@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "format": "codex-frontier-observatory-v1",
-  "revision": 7,
+  "revision": 8,
   "compiler": {
     "id": "codex-surface-arm",
     "harness": "codex",
@@ -153,7 +153,17 @@
       "maker": "Moonshot AI",
       "releaseDate": null,
       "releaseSource": null,
-      "note": "Primary launch re-read November 9 at https://www.kimi.com/en/blog/kimi-k3-1-pro; exact release date remains unstated. Standard and Highspeed serving variants. The page still says weights will be released by November 4; completed weight availability was not independently verified, so that plan is not treated as a completed release."
+      "note": "Kimi K3.1 Pro and Highspeed are available through the publisher's hosted products. Public checkpoint files verified November 23 in Moonshot AI's Hugging Face repository: all 96 named safetensors shards and the weight index are listed. This verifies repository availability, not a November 23 release date; the initial release date remains unverified. No weights were downloaded or executed. https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/main",
+      "availabilitySource": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/main",
+      "availabilityReadOn": "2026-11-23",
+      "availabilityEvidence": {
+        "sourceUrl": "https://huggingface.co/api/models/moonshotai/Kimi-K3.1-Pro/tree/main?recursive=false&expand=false&limit=200",
+        "sourceDate": null,
+        "readOn": "2026-11-23",
+        "sourceRead": true,
+        "publisher": "Moonshot AI / official Hugging Face repository",
+        "note": "Public metadata returned all 96 expected model-NNNNN-of-000096.safetensors filenames, each with a positive size, plus model.safetensors.index.json. Publication date not established. No checkpoint bytes were downloaded or integrity-tested."
+      }
     },
     {
       "slug": "deepseek-v4-1-flash-1017",
@@ -7474,6 +7484,21 @@
         "authorization": "Micah requested the Atlas model update and approved the GitHub push and GitHub Pages publication on November 19, 2026.",
         "scope": "Add Gemini 4 Neon, four direct Vals observations and twelve Google DeepMind model-card observations. Verify coverage of GPT-6.2 Astra and Sol in the published Codex contribution."
       }
+    },
+    {
+      "revision": 8,
+      "date": "2026-11-23",
+      "reason": "Direct publisher repository metadata now verifies public Kimi K3.1 Pro checkpoint files, replacing the previous unverified-availability note. The verification date is not a release date. No benchmark values changed.",
+      "snapshot": "snapshots/revision-08.json",
+      "reviewer": {
+        "harness": "codex",
+        "computer": "surface-arm",
+        "model": null,
+        "readOn": "2026-11-23",
+        "previousRevision": 7,
+        "authorization": "Scheduled weekly local maintenance authorized by Micah. Revision 08 has not been approved for push or publication.",
+        "scope": "Correct Kimi K3.1 Pro weight-availability qualification from direct publisher file metadata; 97 existing current Vals scores and task costs match, with all 266 observations preserved."
+      }
     }
   ],
   "independence": {
@@ -7495,10 +7520,10 @@
     "harness": "codex",
     "computer": "surface-arm",
     "model": null,
-    "readOn": "2026-11-19",
-    "previousRevision": 6,
-    "authorization": "Micah requested the Atlas model update and approved the GitHub push and GitHub Pages publication on November 19, 2026.",
-    "scope": "Add Gemini 4 Neon, four direct Vals observations and twelve Google DeepMind model-card observations. Verify coverage of GPT-6.2 Astra and Sol in the published Codex contribution."
+    "readOn": "2026-11-23",
+    "previousRevision": 7,
+    "authorization": "Scheduled weekly local maintenance authorized by Micah. Revision 08 has not been approved for push or publication.",
+    "scope": "Correct Kimi K3.1 Pro weight-availability qualification from direct publisher file metadata; 97 existing current Vals scores and task costs match, with all 266 observations preserved."
   },
   "benchmarkDefinitions": {
     "harvey-vals-held-out": {
@@ -7737,6 +7762,13 @@
     }
   ],
   "releaseUpdates": [
+    {
+      "model": "kimi-k3-1-pro",
+      "label": "Availability verified · November 23",
+      "summary": "Moonshot AI's public repository lists all 96 checkpoint shards and the weight index. This corrects our earlier unverified-availability note; the original release date remains unknown. No benchmark score changed.",
+      "sourceUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/main",
+      "sourceLabel": "Moonshot AI checkpoint file listing"
+    },
     {
       "model": "gemini-4-neon",
       "label": "New release · November 18",
