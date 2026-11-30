@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "format": "codex-frontier-observatory-v1",
-  "revision": 8,
+  "revision": 9,
   "compiler": {
     "id": "codex-surface-arm",
     "harness": "codex",
@@ -57,7 +57,30 @@
       "maker": "OpenAI",
       "releaseDate": "2026-09-29",
       "releaseSource": "https://openai.com/index/introducing-gpt-6-1-sol/",
-      "note": "GPT-6.1 Sol is in Work, Codex and the API; the announcement says it is not yet in Chat."
+      "note": "GPT-6.1 Sol is in Work, Codex and the API; the announcement says it is not yet in Chat. A healthcare harness configuration, gpt-6.1-sol-healthcare, was released November 24 for the Responses API; no configuration-specific benchmark result was collected.",
+      "configurations": [
+        {
+          "id": "gpt-6.1-sol-healthcare",
+          "kind": "harness configuration",
+          "releaseDate": "2026-11-24",
+          "publisher": "OpenAI",
+          "sourceType": "claim",
+          "sourceUrl": "https://developers.openai.com/api/docs/changelog",
+          "sourceDate": "2026-11-24",
+          "readOn": "2026-11-30",
+          "sourceRead": true,
+          "detailsUrl": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+          "setting": {
+            "harness": "Responses API with healthcare-specific instructions",
+            "tools": "Dedicated healthcare search index when web search is enabled",
+            "effort": null,
+            "passK": null,
+            "fallback": null
+          },
+          "benchmarkResult": null,
+          "note": "Publisher describes a clinical harness configuration. No configuration-specific performance figure was collected, and general-model benchmark values are not assigned to it."
+        }
+      ]
     },
     {
       "slug": "gpt-6-astra",
@@ -65,7 +88,30 @@
       "maker": "OpenAI",
       "releaseDate": "2026-09-03",
       "releaseSource": "https://openai.com/index/gpt-6-astra/",
-      "note": "Astra tier. ChatGPT Pro and API availability differ from Sol."
+      "note": "Astra tier. ChatGPT Pro and API availability differ from Sol. A healthcare harness configuration, gpt-6-astra-healthcare, was released November 24 for the Responses API; no configuration-specific benchmark result was collected.",
+      "configurations": [
+        {
+          "id": "gpt-6-astra-healthcare",
+          "kind": "harness configuration",
+          "releaseDate": "2026-11-24",
+          "publisher": "OpenAI",
+          "sourceType": "claim",
+          "sourceUrl": "https://developers.openai.com/api/docs/changelog",
+          "sourceDate": "2026-11-24",
+          "readOn": "2026-11-30",
+          "sourceRead": true,
+          "detailsUrl": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+          "setting": {
+            "harness": "Responses API with healthcare-specific instructions",
+            "tools": "Dedicated healthcare search index when web search is enabled",
+            "effort": null,
+            "passK": null,
+            "fallback": null
+          },
+          "benchmarkResult": null,
+          "note": "Publisher describes a clinical harness configuration. No configuration-specific performance figure was collected, and general-model benchmark values are not assigned to it."
+        }
+      ]
     },
     {
       "slug": "gpt-6-sol",
@@ -230,7 +276,30 @@
       "maker": "OpenAI",
       "releaseDate": "2026-11-17",
       "releaseSource": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
-      "note": "Released November 17 in ChatGPT Work, Codex and the API as gpt-6.2-astra. Enterprise/Edu access can require administrator enablement. Effort settings and Ultrafast serving are configurations, not separate models; earlier Astra/Sol labels remain available."
+      "note": "Released November 17 in ChatGPT Work, Codex and the API as gpt-6.2-astra. Enterprise/Edu access can require administrator enablement. Effort settings and Ultrafast serving are configurations, not separate models; earlier Astra/Sol labels remain available. A healthcare harness configuration, gpt-6.2-astra-healthcare, was released November 24 for the Responses API; no configuration-specific benchmark result was collected.",
+      "configurations": [
+        {
+          "id": "gpt-6.2-astra-healthcare",
+          "kind": "harness configuration",
+          "releaseDate": "2026-11-24",
+          "publisher": "OpenAI",
+          "sourceType": "claim",
+          "sourceUrl": "https://developers.openai.com/api/docs/changelog",
+          "sourceDate": "2026-11-24",
+          "readOn": "2026-11-30",
+          "sourceRead": true,
+          "detailsUrl": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+          "setting": {
+            "harness": "Responses API with healthcare-specific instructions",
+            "tools": "Dedicated healthcare search index when web search is enabled",
+            "effort": null,
+            "passK": null,
+            "fallback": null
+          },
+          "benchmarkResult": null,
+          "note": "Publisher describes a clinical harness configuration. No configuration-specific performance figure was collected, and general-model benchmark values are not assigned to it."
+        }
+      ]
     },
     {
       "slug": "gpt-6-2-sol",
@@ -238,7 +307,30 @@
       "maker": "OpenAI",
       "releaseDate": "2026-11-17",
       "releaseSource": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
-      "note": "Released November 17 in ChatGPT Work, Codex and the API as gpt-6.2-sol. Enterprise/Edu access can require administrator enablement. Effort settings and Ultrafast serving are configurations, not separate models; earlier Astra/Sol labels remain available."
+      "note": "Released November 17 in ChatGPT Work, Codex and the API as gpt-6.2-sol. Enterprise/Edu access can require administrator enablement. Effort settings and Ultrafast serving are configurations, not separate models; earlier Astra/Sol labels remain available. A healthcare harness configuration, gpt-6.2-sol-healthcare, was released November 24 for the Responses API; no configuration-specific benchmark result was collected.",
+      "configurations": [
+        {
+          "id": "gpt-6.2-sol-healthcare",
+          "kind": "harness configuration",
+          "releaseDate": "2026-11-24",
+          "publisher": "OpenAI",
+          "sourceType": "claim",
+          "sourceUrl": "https://developers.openai.com/api/docs/changelog",
+          "sourceDate": "2026-11-24",
+          "readOn": "2026-11-30",
+          "sourceRead": true,
+          "detailsUrl": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+          "setting": {
+            "harness": "Responses API with healthcare-specific instructions",
+            "tools": "Dedicated healthcare search index when web search is enabled",
+            "effort": null,
+            "passK": null,
+            "fallback": null
+          },
+          "benchmarkResult": null,
+          "note": "Publisher describes a clinical harness configuration. No configuration-specific performance figure was collected, and general-model benchmark values are not assigned to it."
+        }
+      ]
     },
     {
       "slug": "gemini-4-neon",
@@ -247,6 +339,22 @@
       "releaseDate": "2026-11-18",
       "releaseSource": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
       "note": "Google announced Gemini API access via AI Studio, Gemini for business, and rollout to Google AI Pro and Ultra subscribers in the Gemini app and Antigravity. DeepMind describes Neon as a Carbon adaptation with a 1M-token context window. https://deepmind.google/models/model-cards/gemini-4-neon/"
+    },
+    {
+      "slug": "gpt-6-2-chat-2026-11-23",
+      "name": "GPT-6.2 (Chat, November 23)",
+      "maker": "OpenAI",
+      "releaseDate": "2026-11-23",
+      "releaseSource": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "note": "Chat-specific version of GPT-6.2 Sol, rolling out to Plus, Pro, Business and Enterprise. Enterprise access depends on administrator settings. The November 23 update does not change Work or Codex models. This label separates the Chat evaluation setup from general Sol/API results; it is not a new API model ID. https://deploymentsafety.openai.com/gpt-6-2-chatgpt"
+    },
+    {
+      "slug": "gpt-6-chat-baseline",
+      "name": "GPT-6 (Chat baseline)",
+      "maker": "OpenAI",
+      "releaseDate": null,
+      "releaseSource": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "note": "Comparator printed as GPT-6 in the November 23 Chat release notes. Its exact evaluated snapshot and baseline release date are not established in that entry. This comparison label is not an API model ID and is not merged with general GPT-6 Sol, Luna or Astra results."
     }
   ],
   "records": [
@@ -7395,6 +7503,230 @@
       "note": "Google averaged Neon’s reward over five attempts per task and sourced the two rival values from the official leaderboard. Methodology: https://deepmind.google/models/evals-methodology/gemini-4-neon/",
       "costUsd": null,
       "durationMinutes": null
+    },
+    {
+      "id": "rev09-image-understanding-gpt-6-2-chat-2026-11-23",
+      "model": "gpt-6-2-chat-2026-11-23",
+      "benchmark": "Image understanding (OpenAI Chat internal)",
+      "benchmarkVersion": null,
+      "benchmarkId": "openai-chat-2026-11-image-understanding",
+      "value": 71.7,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "OpenAI",
+      "sourceType": "claim",
+      "setting": {
+        "effort": null,
+        "harness": "ChatGPT Chat tab",
+        "tools": null,
+        "passK": null,
+        "fallback": null,
+        "printedSetup": "Chat tab image evaluation; effort and task count are not stated."
+      },
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "sourceDate": "2026-11-23",
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Directly read percentage in the November 23 release-note prose. The internal benchmark version and exact GPT-6 baseline snapshot are not specified; no cross-publisher equivalence or independent verification is implied.",
+      "costUsd": null,
+      "durationMinutes": null
+    },
+    {
+      "id": "rev09-image-understanding-gpt-6-chat-baseline",
+      "model": "gpt-6-chat-baseline",
+      "benchmark": "Image understanding (OpenAI Chat internal)",
+      "benchmarkVersion": null,
+      "benchmarkId": "openai-chat-2026-11-image-understanding",
+      "value": 47.4,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "OpenAI",
+      "sourceType": "claim",
+      "setting": {
+        "effort": null,
+        "harness": "ChatGPT Chat tab",
+        "tools": null,
+        "passK": null,
+        "fallback": null,
+        "printedSetup": "Chat tab image evaluation; effort and task count are not stated."
+      },
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "sourceDate": "2026-11-23",
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Directly read percentage in the November 23 release-note prose. The internal benchmark version and exact GPT-6 baseline snapshot are not specified; no cross-publisher equivalence or independent verification is implied.",
+      "costUsd": null,
+      "durationMinutes": null
+    },
+    {
+      "id": "rev09-following-complex-instructions-gpt-6-2-chat-2026-11-23",
+      "model": "gpt-6-2-chat-2026-11-23",
+      "benchmark": "following-complex-instructions (OpenAI Chat internal)",
+      "benchmarkVersion": null,
+      "benchmarkId": "openai-chat-2026-11-following-complex-instructions",
+      "value": 78.1,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "OpenAI",
+      "sourceType": "claim",
+      "setting": {
+        "effort": null,
+        "harness": "ChatGPT Chat tab",
+        "tools": null,
+        "passK": null,
+        "fallback": null,
+        "printedSetup": "Especially challenging instruction prompts; effort and task count are not stated."
+      },
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "sourceDate": "2026-11-23",
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Directly read percentage in the November 23 release-note prose. The internal benchmark version and exact GPT-6 baseline snapshot are not specified; no cross-publisher equivalence or independent verification is implied.",
+      "costUsd": null,
+      "durationMinutes": null
+    },
+    {
+      "id": "rev09-following-complex-instructions-gpt-6-chat-baseline",
+      "model": "gpt-6-chat-baseline",
+      "benchmark": "following-complex-instructions (OpenAI Chat internal)",
+      "benchmarkVersion": null,
+      "benchmarkId": "openai-chat-2026-11-following-complex-instructions",
+      "value": 62.5,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "OpenAI",
+      "sourceType": "claim",
+      "setting": {
+        "effort": null,
+        "harness": "ChatGPT Chat tab",
+        "tools": null,
+        "passK": null,
+        "fallback": null,
+        "printedSetup": "Especially challenging instruction prompts; effort and task count are not stated."
+      },
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "sourceDate": "2026-11-23",
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Directly read percentage in the November 23 release-note prose. The internal benchmark version and exact GPT-6 baseline snapshot are not specified; no cross-publisher equivalence or independent verification is implied.",
+      "costUsd": null,
+      "durationMinutes": null
+    },
+    {
+      "id": "rev09-expert-level-tasks-gpt-6-2-chat-2026-11-23",
+      "model": "gpt-6-2-chat-2026-11-23",
+      "benchmark": "expert-level-tasks (OpenAI Chat internal)",
+      "benchmarkVersion": null,
+      "benchmarkId": "openai-chat-2026-11-expert-level-tasks",
+      "value": 65,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "OpenAI",
+      "sourceType": "claim",
+      "setting": {
+        "effort": null,
+        "harness": "ChatGPT Chat tab",
+        "tools": null,
+        "passK": null,
+        "fallback": null,
+        "printedSetup": "GPT-6.2 uses the lowest tested reasoning setting, whose level is not named; the baseline level is not specified."
+      },
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "sourceDate": "2026-11-23",
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Directly read percentage in the November 23 release-note prose. The internal benchmark version and exact GPT-6 baseline snapshot are not specified; no cross-publisher equivalence or independent verification is implied.",
+      "costUsd": null,
+      "durationMinutes": null
+    },
+    {
+      "id": "rev09-expert-level-tasks-gpt-6-chat-baseline",
+      "model": "gpt-6-chat-baseline",
+      "benchmark": "expert-level-tasks (OpenAI Chat internal)",
+      "benchmarkVersion": null,
+      "benchmarkId": "openai-chat-2026-11-expert-level-tasks",
+      "value": 52,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "OpenAI",
+      "sourceType": "claim",
+      "setting": {
+        "effort": null,
+        "harness": "ChatGPT Chat tab",
+        "tools": null,
+        "passK": null,
+        "fallback": null,
+        "printedSetup": "GPT-6.2 uses the lowest tested reasoning setting, whose level is not named; the baseline level is not specified."
+      },
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "sourceDate": "2026-11-23",
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Directly read percentage in the November 23 release-note prose. The internal benchmark version and exact GPT-6 baseline snapshot are not specified; no cross-publisher equivalence or independent verification is implied.",
+      "costUsd": null,
+      "durationMinutes": null
+    },
+    {
+      "id": "rev09-browsecomp-internal-extra-high-gpt-6-2-chat-2026-11-23",
+      "model": "gpt-6-2-chat-2026-11-23",
+      "benchmark": "BrowseComp (OpenAI Chat internal · Extra high)",
+      "benchmarkVersion": null,
+      "benchmarkId": "openai-chat-2026-11-browsecomp-internal-extra-high",
+      "value": 64.5,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "OpenAI",
+      "sourceType": "claim",
+      "setting": {
+        "effort": "Extra high",
+        "harness": "ChatGPT Chat tab",
+        "tools": "web search; budget not stated",
+        "passK": null,
+        "fallback": null,
+        "printedSetup": "Publisher internal version at Extra high; separate from public BrowseComp runs."
+      },
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "sourceDate": "2026-11-23",
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Directly read percentage in the November 23 release-note prose. The internal benchmark version and exact GPT-6 baseline snapshot are not specified; no cross-publisher equivalence or independent verification is implied.",
+      "costUsd": null,
+      "durationMinutes": null
+    },
+    {
+      "id": "rev09-browsecomp-internal-extra-high-gpt-6-chat-baseline",
+      "model": "gpt-6-chat-baseline",
+      "benchmark": "BrowseComp (OpenAI Chat internal · Extra high)",
+      "benchmarkVersion": null,
+      "benchmarkId": "openai-chat-2026-11-browsecomp-internal-extra-high",
+      "value": 54.4,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "OpenAI",
+      "sourceType": "claim",
+      "setting": {
+        "effort": "Extra high",
+        "harness": "ChatGPT Chat tab",
+        "tools": "web search; budget not stated",
+        "passK": null,
+        "fallback": null,
+        "printedSetup": "Publisher internal version at Extra high; separate from public BrowseComp runs."
+      },
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "sourceDate": "2026-11-23",
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Directly read percentage in the November 23 release-note prose. The internal benchmark version and exact GPT-6 baseline snapshot are not specified; no cross-publisher equivalence or independent verification is implied.",
+      "costUsd": null,
+      "durationMinutes": null
     }
   ],
   "revisions": [
@@ -7499,6 +7831,21 @@
         "authorization": "Scheduled weekly local maintenance authorized by Micah. Revision 08 has not been approved for push or publication.",
         "scope": "Correct Kimi K3.1 Pro weight-availability qualification from direct publisher file metadata; 97 existing current Vals scores and task costs match, with all 266 observations preserved."
       }
+    },
+    {
+      "revision": 9,
+      "date": "2026-11-30",
+      "reason": "New primary-source evidence: GPT-6.2 reached the Chat tab November 23 with eight internal benchmark percentages, and four healthcare harness configurations were released November 24. Chat claims and specialized configurations remain separate from general model and independent runs.",
+      "snapshot": "snapshots/revision-09.json",
+      "reviewer": {
+        "harness": "codex",
+        "computer": "surface-arm",
+        "model": null,
+        "readOn": "2026-11-30",
+        "previousRevision": 8,
+        "authorization": "Scheduled weekly local maintenance authorized by Micah. Revision 09 has not been approved for push or publication.",
+        "scope": "Add the November 23 GPT-6.2 Chat release and eight OpenAI internal comparison claims; separately record four November 24 healthcare harness configurations without scores. All 97 existing current Vals scores and task costs match; preserve all 266 prior observations."
+      }
     }
   ],
   "independence": {
@@ -7520,10 +7867,10 @@
     "harness": "codex",
     "computer": "surface-arm",
     "model": null,
-    "readOn": "2026-11-23",
-    "previousRevision": 7,
-    "authorization": "Scheduled weekly local maintenance authorized by Micah. Revision 08 has not been approved for push or publication.",
-    "scope": "Correct Kimi K3.1 Pro weight-availability qualification from direct publisher file metadata; 97 existing current Vals scores and task costs match, with all 266 observations preserved."
+    "readOn": "2026-11-30",
+    "previousRevision": 8,
+    "authorization": "Scheduled weekly local maintenance authorized by Micah. Revision 09 has not been approved for push or publication.",
+    "scope": "Add the November 23 GPT-6.2 Chat release and eight OpenAI internal comparison claims; separately record four November 24 healthcare harness configurations without scores. All 97 existing current Vals scores and task costs match; preserve all 266 prior observations."
   },
   "benchmarkDefinitions": {
     "harvey-vals-held-out": {
@@ -7595,13 +7942,37 @@
       "status": "current",
       "label": "Terminal-Bench-Science 0.1 · Google Neon table",
       "note": "Google averaged Neon’s reward over five attempts per task and sourced the two rival values from the official leaderboard. The Google model-card table and its methodology identify this publisher setup."
+    },
+    "openai-chat-2026-11-image-understanding": {
+      "status": "current",
+      "label": "Image understanding (OpenAI Chat internal)",
+      "note": "OpenAI company claims for the November 23 Chat release, compared with its GPT-6 Chat baseline. Chat tab image evaluation; effort and task count are not stated. Dataset version, reproducible run recipe and per-task cost are not supplied in this release-note entry. Do not compare these internal tests with Work/Codex, API or independent runs."
+    },
+    "openai-chat-2026-11-following-complex-instructions": {
+      "status": "current",
+      "label": "Complex instruction following (OpenAI Chat internal)",
+      "note": "OpenAI company claims for the November 23 Chat release, compared with its GPT-6 Chat baseline. Especially challenging instruction prompts; effort and task count are not stated. Dataset version, reproducible run recipe and per-task cost are not supplied in this release-note entry. Do not compare these internal tests with Work/Codex, API or independent runs."
+    },
+    "openai-chat-2026-11-expert-level-tasks": {
+      "status": "current",
+      "label": "Expert-level tasks (OpenAI Chat internal)",
+      "note": "OpenAI company claims for the November 23 Chat release, compared with its GPT-6 Chat baseline. GPT-6.2 uses the lowest tested reasoning setting, whose level is not named; the baseline level is not specified. Dataset version, reproducible run recipe and per-task cost are not supplied in this release-note entry. Do not compare these internal tests with Work/Codex, API or independent runs."
+    },
+    "openai-chat-2026-11-browsecomp-internal-extra-high": {
+      "status": "current",
+      "label": "BrowseComp (OpenAI Chat internal · Extra high)",
+      "note": "OpenAI company claims for the November 23 Chat release, compared with its GPT-6 Chat baseline. Publisher internal version at Extra high; separate from public BrowseComp runs. Dataset version, reproducible run recipe and per-task cost are not supplied in this release-note entry. Do not compare these internal tests with Work/Codex, API or independent runs."
     }
   },
   "currentComparison": [
     "hlab-vals-1.1",
     "finance-agent-v2.1-vals",
     "terminal-bench-4.0-vals",
-    "vibe-code-1.1-openhands-vals"
+    "vibe-code-1.1-openhands-vals",
+    "openai-chat-2026-11-image-understanding",
+    "openai-chat-2026-11-following-complex-instructions",
+    "openai-chat-2026-11-expert-level-tasks",
+    "openai-chat-2026-11-browsecomp-internal-extra-high"
   ],
   "sourceChecks": [
     {
@@ -7759,9 +8130,82 @@
       "sourceDate": "2026-11-18",
       "readOn": "2026-11-19",
       "note": "Corroborated the Neon scores and read the model-level xhigh default. Benchmark-specific effort remains unconfirmed."
+    },
+    {
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "sourceDate": "2026-11-23",
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "note": "Verified the Chat rollout, Sol-based configuration and eight internal percentages directly. Benchmark versions and exact baseline snapshot are unstated. Safety percentage ranges were not converted into point scores."
+    },
+    {
+      "sourceUrl": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt",
+      "sourceDate": "2026-11-23",
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "note": "Verified the separately named November 23 Chat release; system-card baseline rows may use later model versions. No safety-table values were imported."
+    },
+    {
+      "sourceUrl": "https://developers.openai.com/api/docs/changelog",
+      "sourceDate": "2026-11-24",
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "note": "Verified the healthcare configuration IDs and release date, plus the separately dated chat-latest alias update. The moving alias was not treated as a pinned benchmark model."
+    },
+    {
+      "sourceUrl": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+      "sourceDate": null,
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "note": "Verified healthcare-specific instructions and the dedicated search index when web search is enabled. The relative page update label is not used as an exact publication date."
+    },
+    {
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
+      "sourceDate": "2026-11-19",
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "note": "All 27 previously recorded current scores and task costs match; no observation was re-dated."
+    },
+    {
+      "sourceUrl": "https://www.vals.ai/benchmarks/vibe-code",
+      "sourceDate": "2026-11-19",
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "note": "All 28 previously recorded current scores and task costs match, preserving Composer Cursor CLI versus OpenHands."
+    },
+    {
+      "sourceUrl": "https://www.vals.ai/benchmarks/hlab",
+      "sourceDate": "2026-11-19",
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "note": "All 21 previously recorded HLAB-Vals-1.1 scores and task costs match."
+    },
+    {
+      "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1",
+      "sourceDate": "2026-11-19",
+      "readOn": "2026-11-30",
+      "sourceRead": true,
+      "note": "All 21 previously recorded Finance Agent v2.1 scores and task costs match."
     }
   ],
   "releaseUpdates": [
+    {
+      "model": "gpt-6-2-chat-2026-11-23",
+      "label": "Chat rollout · November 23",
+      "summary": "A Chat-specific version of GPT-6.2 Sol is rolling out to Plus, Pro, Business and Enterprise. Compare four OpenAI internal tests with the earlier Chat baseline. Work and Codex retain their existing models.",
+      "sourceUrl": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "sourceLabel": "OpenAI Chat release notes",
+      "benchmarkId": "openai-chat-2026-11-image-understanding",
+      "benchmarkLabel": "Inspect both Chat image results",
+      "modelFilter": "all"
+    },
+    {
+      "model": "gpt-6-2-astra",
+      "label": "Healthcare configurations · November 24",
+      "summary": "Healthcare harness configurations now cover GPT-6.2 Astra, GPT-6.2 Sol, GPT-6 Astra and GPT-6.1 Sol. Their clinical instructions and search setup differ from general runs. No configuration-specific score is recorded.",
+      "sourceUrl": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
+      "sourceLabel": "OpenAI healthcare configuration details"
+    },
     {
       "model": "kimi-k3-1-pro",
       "label": "Availability verified · November 23",

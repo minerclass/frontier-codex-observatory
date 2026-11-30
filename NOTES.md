@@ -244,3 +244,27 @@ All 97 previously collected numeric scores and task costs on the current four Va
 Revision 08 changes one model's availability qualification and adds a source-backed availability card. All 266 observation records and original compiler metadata remain structurally identical; prior snapshots and initial chart exports are untouched. No paid model API or benchmark was run. No push, publication, atlas edit, inbox post or message to another chat was performed.
 
 Validation: eight integrity tests and fifteen browser assertions passed. Current/generated/snapshot/download JSON agree; earlier observations, snapshots and chart archives are preserved. See docs/revision-08-validation.md.
+
+
+## November 30, 2026 · Revision 09 · Chat release and healthcare configurations
+
+Written on: surface-arm · codex · 2026-11-30
+
+OpenAI's November 23 release notes now document a Chat-specific version of GPT-6.2 Sol. This review adds a separate Chat label and the publisher's GPT-6 Chat comparator, whose exact evaluated snapshot remains unverified. The November 23 rollout date applies to the new Chat configuration; the comparator's release date remains null. The update does not change Work or Codex models. The API changelog separately dates the moving chat-latest alias update November 24; no fixed benchmark identity is inferred from that alias.
+
+Eight percentages were read directly from the release-note prose: image understanding 71.7 versus 47.4; challenging instruction following 78.1 versus 62.5; internal expert-level tasks 65 versus 52; and internal BrowseComp at Extra high 64.5 versus 54.4. These are OpenAI company claims in four separate internal setups. Printed image labels are retained, benchmark versions and unspecified settings remain null, and the lowest tested reasoning setting is not guessed. No public BrowseComp or Work/Codex result is substituted. Reported teen-safety ranges were not reduced to midpoint scores.
+
+The November 24 API changelog lists four healthcare IDs, one each for GPT-6.2 Astra, GPT-6.2 Sol, GPT-6 Astra and GPT-6.1 Sol. The help article describes clinical instructions and a dedicated search index when web search is enabled. They are retained as harness configurations under the existing models, with null benchmark results. No independently verified improvement or different model weights are implied. The article's relative update label does not establish an exact source date.
+
+Primary sources, read directly November 30:
+
+- https://help.openai.com/en/articles/6825453-chatgpt-release-notes (November 23 entry)
+- https://deploymentsafety.openai.com/gpt-6-2-chatgpt (November 23 system card, identity/limitations only)
+- https://developers.openai.com/api/docs/changelog (November 24 entries)
+- https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api (exact article date unstated)
+
+The four current Vals boards still show November 19 updates. All 97 previously recorded current scores and task costs match: 27 Terminal-Bench 4.0, 28 Vibe Code v1.1 including the separate Composer Cursor CLI row, 21 HLAB-Vals-1.1 and 21 Finance Agent v2.1. This does not reverify every historical claim or duration. The 266 prior records, three null scores, original compiler metadata, revision 01–08 snapshots and initial chart archive remain intact. The current chart selector now includes the four separate OpenAI Chat tests with publisher-specific labels and source links.
+
+This is a local review only. No model API or benchmark was run, and no push, publication, atlas edit, inbox post or message to another chat was performed. Validation and local review artifacts are recorded in docs/revision-09-validation.md.
+
+Validation: eight integrity tests and affected browser checks passed. Desktop and mobile screenshots were visually inspected, including light/dark chart appearance. Current/generated/snapshot/download data agree; previous observations, snapshots and chart archives are preserved. See docs/revision-09-validation.md.

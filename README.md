@@ -4,7 +4,7 @@ A standalone, local-first Codex contribution to Micah's Frontier Benchmark Atlas
 
 ## Current source revision
 
-Revision 08, reviewed from Surface ARM on November 23, 2026, contains the same 28 model labels and 266 observations. It corrects Kimi K3.1 Pro checkpoint availability using the publisher's public file metadata. All scores, original compiler metadata, previous snapshots and initial charts are preserved. This revision is local; the last publication approval remains November 19 for revision 07.
+Revision 09, reviewed from Surface ARM on November 30, 2026, contains 30 model/configuration labels and 274 observations. It adds the November 23 GPT-6.2 Chat release and eight OpenAI internal benchmark percentages, with the Chat baseline kept separate from general model results. Four November 24 healthcare harness configurations are documented without benchmark scores. All 266 prior observations, original compiler metadata, previous snapshots and initial charts are preserved. This revision is local; the last publication approval remains November 19 for revision 07.
 
 ## Review
 

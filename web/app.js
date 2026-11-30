@@ -45,13 +45,13 @@
   const currentBenchmark = document.getElementById('current-benchmark');
   currentBenchmark.innerHTML = data.currentComparison.map(id => {
     const row = data.records.find(row => row.benchmarkId === id);
-    return `<option value="${escape(id)}">${escape(data.benchmarkDefinitions?.[id]?.label || row.benchmark)} · Vals AI</option>`;
+    return `<option value="${escape(id)}">${escape(data.benchmarkDefinitions?.[id]?.label || row.benchmark)} · ${escape(row.publisher)}</option>`;
   }).join('');
   function renderCurrent() {
     const rows = data.records.filter(row => row.benchmarkId === currentBenchmark.value && row.value !== null).sort((a,b) => b.value-a.value);
     const note = data.benchmarkDefinitions?.[currentBenchmark.value]?.note || 'Selected published Vals results. Open a source receipt to see when a result was collected. All bars use this benchmark setup.';
     document.getElementById('current-note').textContent = note;
-    document.getElementById('current-comparison').innerHTML = `<ol class="score-bars" aria-label="Published scores, highest first">${rows.map(row => `<li><span class="score-name">${escape(modelMap.get(row.model).name)}</span><span class="score-track" aria-hidden="true"><span style="width:${row.value}%"></span></span><strong>${format(row)}</strong></li>`).join('')}</ol><p class="small quiet">0–100% scale · ${rows.length} collected model results · <a href="${escape(rows[0].sourceUrl)}" target="_blank" rel="noopener noreferrer">Read the Vals source ↗</a></p>`;
+    document.getElementById('current-comparison').innerHTML = `<ol class="score-bars" aria-label="Published scores, highest first">${rows.map(row => `<li><span class="score-name">${escape(modelMap.get(row.model).name)}</span><span class="score-track" aria-hidden="true"><span style="width:${row.value}%"></span></span><strong>${format(row)}</strong></li>`).join('')}</ol><p class="small quiet">0–100% scale · ${rows.length} collected model results · <a href="${escape(rows[0].sourceUrl)}" target="_blank" rel="noopener noreferrer">Read ${escape(rows[0].publisher)} source ↗</a></p>`;
   }
   currentBenchmark.addEventListener('change', renderCurrent);
   currentBenchmark.value = 'terminal-bench-4.0-vals';
