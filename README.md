@@ -4,7 +4,7 @@ A standalone, local-first Codex contribution to Micah's Frontier Benchmark Atlas
 
 ## Current source revision
 
-Revision 09, reviewed from Surface ARM on November 30, 2026, contains 30 model/configuration labels and 274 observations. It adds the November 23 GPT-6.2 Chat release and eight OpenAI internal benchmark percentages, with the Chat baseline kept separate from general model results. Four November 24 healthcare harness configurations are documented without benchmark scores. All 266 prior observations, original compiler metadata, previous snapshots and initial charts are preserved. This revision is local; the last publication approval remains November 19 for revision 07.
+Revision 10, reviewed from Surface ARM on December 7, 2026, contains 32 model labels and 299 observations. It adds 25 Vibe Code Bench v1.1.1 grades separately from archived v1.1, because Vals regraded existing applications under stricter checks. Gemini 4 Live and Live Translate are registered without coding or general-agent scores. All 274 earlier observations, previous snapshots, compiler provenance and initial charts are preserved. This revision is local; the last publication approval remains November 19 for revision 07.
 
 ## Review
 

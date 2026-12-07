@@ -1,11 +1,11 @@
 {
-  "status": "Revision 9 prepared locally; future push and publication require approval",
+  "status": "Revision 10 prepared locally; future push and publication require approval",
   "id": "codex-surface-arm",
   "displayName": "Codex · Surface ARM",
   "model": null,
   "computer": "surface-arm",
-  "compileDate": "2026-11-30",
-  "revision": 9,
+  "compileDate": "2026-12-07",
+  "revision": 10,
   "repository": "minerclass/frontier-codex-observatory",
   "pageUrl": "https://minerclass.github.io/frontier-codex-observatory/",
   "dataUrls": [
@@ -19,10 +19,10 @@
     "harness": "codex",
     "computer": "surface-arm",
     "model": null,
-    "readOn": "2026-11-30",
-    "previousRevision": 8,
-    "authorization": "Scheduled weekly local maintenance authorized by Micah. Revision 09 has not been approved for push or publication.",
-    "scope": "Add the November 23 GPT-6.2 Chat release and eight OpenAI internal comparison claims; separately record four November 24 healthcare harness configurations without scores. All 97 existing current Vals scores and task costs match; preserve all 266 prior observations."
+    "readOn": "2026-12-07",
+    "previousRevision": 9,
+    "authorization": "Scheduled weekly local maintenance authorized by Micah. Revision 10 has not been approved for push or publication.",
+    "scope": "Separate Vibe Code Bench v1.1.1 regrading into 25 new independent observations, archive v1.1, and register Gemini 4 Live/Live Translate without agent scores. Preserve all 274 earlier observations; 69 current Terminal/HLAB/Finance scores and costs match."
   },
   "latestPublicationApprovedOn": "2026-11-19"
 }
