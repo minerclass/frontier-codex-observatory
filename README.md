@@ -4,7 +4,7 @@ A standalone, local-first Codex contribution to Micah's Frontier Benchmark Atlas
 
 ## Current source revision
 
-Revision 10, reviewed from Surface ARM on December 7, 2026, contains 32 model labels and 299 observations. It adds 25 Vibe Code Bench v1.1.1 grades separately from archived v1.1, because Vals regraded existing applications under stricter checks. Gemini 4 Live and Live Translate are registered without coding or general-agent scores. All 274 earlier observations, previous snapshots, compiler provenance and initial charts are preserved. This revision is local; the last publication approval remains November 19 for revision 07.
+Revision 11, reviewed from Surface ARM on December 21, 2026, contains 40 model labels and 362 observations. It adds eight labels, 45 independent Vals figures including distinct Terminal-Bench 4.1, and 18 attributed lab-table figures. GPT-Ada partner access and three healthcare configurations have no inferred scores. All 299 earlier observations, compiler provenance, snapshots and initial charts are preserved. This revision is local and requires separate publication approval.
 
 ## Review
 

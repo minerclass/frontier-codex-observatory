@@ -54,7 +54,7 @@
     document.getElementById('current-comparison').innerHTML = `<ol class="score-bars" aria-label="Published scores, highest first">${rows.map(row => `<li><span class="score-name">${escape(modelMap.get(row.model).name)}</span><span class="score-track" aria-hidden="true"><span style="width:${row.value}%"></span></span><strong>${format(row)}</strong></li>`).join('')}</ol><p class="small quiet">0–100% scale · ${rows.length} collected model results · <a href="${escape(rows[0].sourceUrl)}" target="_blank" rel="noopener noreferrer">Read ${escape(rows[0].publisher)} source ↗</a></p>`;
   }
   currentBenchmark.addEventListener('change', renderCurrent);
-  currentBenchmark.value = 'terminal-bench-4.0-vals';
+  currentBenchmark.value = data.defaultComparison || data.currentComparison[0];
   renderCurrent();
   const benchmark = document.getElementById('benchmark');
   const model = document.getElementById('model');
