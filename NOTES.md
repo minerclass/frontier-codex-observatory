@@ -354,3 +354,10 @@ All 112 tracked current Vals scores and task costs match their December 22 board
 All 362 prior observations, 40 model entries, original compiler metadata, three null scores, revision 01–11 snapshots and seven original charts are preserved. Revision 12 has 41 model labels and 370 observations. This is local review only: no paid API, benchmark execution, push, publication, atlas edit, inbox post or external message. Validation and review artifacts are recorded in docs/revision-12-validation.md.
 
 Validation: eight existing integrity tests and 31 focused browser checks passed. Both new charts, source filtering and desktop/mobile light/dark appearances were reviewed. Source/generated/snapshot/download JSON agree; earlier records, registry entries, snapshots and initial chart hashes are preserved. See docs/revision-12-validation.md.
+
+
+## December 29, 2026 · Revision 12 publication approval
+
+Written on: surface-arm · codex · 2026-12-29
+
+After reviewing the local packet, Micah explicitly authorized publication: "You can push it". This approves pushing the reviewed cumulative revision 12 packet, including the locally retained revision 08–11 history, to this repository's main branch and its existing GitHub Pages workflow. The source snapshots retain the review-time authorization statements; this later human approval is recorded separately. It does not authorize future updates, atlas edits, inbox posts or other external messages. Deployment and live-output verification follow the push.

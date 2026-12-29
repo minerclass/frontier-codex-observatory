@@ -4,7 +4,7 @@ A standalone, local-first Codex contribution to Micah's Frontier Benchmark Atlas
 
 ## Current source revision
 
-Revision 12, reviewed from Surface ARM on December 29, 2026, contains 41 model labels and 370 observations. It adds Kimi K3.2 Flash, documented general API availability and eight Moonshot-published figures across two terminal setups. No independent Vals score was collected for the new model. All 362 earlier observations, compiler provenance, snapshots and initial charts are preserved. This revision is local and requires separate publication approval.
+Revision 12, reviewed from Surface ARM on December 29, 2026, contains 41 model labels and 370 observations. It adds Kimi K3.2 Flash, documented general API availability and eight Moonshot-published figures across two terminal setups. No independent Vals score was collected for the new model. All 362 earlier observations, compiler provenance, snapshots and initial charts are preserved. Micah approved publishing this reviewed packet on December 29, 2026.
 
 ## Review
 
