@@ -327,3 +327,30 @@ Primary sources read directly:
 The guessed English Helium blog URL was unavailable; the official model card and linked evaluation PDF supply collected evidence. Historical company claims were not comprehensively refreshed. Revision 01–10 snapshots, three existing null scores and original charts remain intact. No paid API, benchmark execution, push, publication, atlas edit, inbox post or external message was performed. This is local review only; see docs/revision-11-validation.md.
 
 Final validation completed December 22: eight integrity tests and 40 browser checks passed. Source/generated/snapshot/download JSON agree. Desktop and mobile source comparisons were visually inspected, including light/dark appearance; earlier observations and snapshots are preserved. Source read/review date remains December 21. See docs/revision-11-validation.md.
+
+
+## December 29, 2026 · Revision 12 · Kimi K3.2 Flash
+
+Written on: surface-arm · codex · 2026-12-29
+
+The December 21 review is the baseline. Moonshot's official research index dates the K3.2 Flash announcement December 22. The launch describes Work, Code, web and app access, with general API and weights planned later. Current official API documentation now documents kimi-k3.2-flash, and the live Chinese pricing page/FAQ states API availability. Kimi Code separately documents its subscription model ID k3.2-flash. These are publisher-documented access surfaces; no authenticated request was made. The exact general API activation date is unknown, and open-weight availability was not verified. The API site's root was inaccessible through the fetch tool; linked guide and pricing pages were readable. An older search snippet retained pending API wording, so current primary pages control this review.
+
+Two rows were read visually from the launch's linked benchmark graphic in a browser, including its evaluation footer. Kimi scores 60.6 on Terminal-Bench 4.1 and 47.1 on Terminal-Bench-Science 0.1. The same two rows supply DeepSeek V4.1 Flash 1214 at 61.1/46.5, GPT-6.2 Sol at 61.5/67.1 and Claude Opus 5.5 at 66.4/63.3. This selected addition contains eight figures: two own-lab claims and six rival-table entries published by Moonshot. MiniMax and other graphic rows were outside this selected addition.
+
+The footer specifies max reasoning effort for all results, and Claude Code with temperature 1.0/top-p 0.95 for Kimi coding benchmarks. Rival harnesses, tools, pass@k, fallback, individual run dates, costs and durations are unstated. The graphic's bare 0–100 terminal scores are stored as percentages with this interpretation noted. Publication date is supported by the official research index. Moonshot setup IDs and display labels are distinct from Vals, AA and other lab tables. Everyday Kimi Code high-effort recommendations are not applied to these max-effort benchmark results. Advertised token rates are not converted into task costs.
+
+Direct sources:
+
+- https://www.kimi.com/en/blog/ (announcement date)
+- https://www.kimi.com/en/blog/kimi-k3-2-flash
+- https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp (printed values and footer)
+- https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart (current API guide; exact publication date unstated)
+- https://platform.kimi.com/docs/pricing/chat
+- https://www.kimi.com/resources/kimi-k3-2-flash-pricing (live page and FAQ)
+- https://www.kimi.com/code/docs/en/third-party-tools/claude-code.html
+
+All 112 tracked current Vals scores and task costs match their December 22 boards: 24 Terminal-Bench 4.1, 32 Vibe Code v1.1.1, 28 HLAB-Vals-1.1 and 28 Finance Agent v2.1. No K3.2 Flash row was collected on those four boards; no independent score or zero is assigned. Unchanged records retain their prior dates. A newer board date alone does not establish a changed model or evaluation. Maker release indexes were checked for further relevant announcements; new general-agent model evidence in this pass was Kimi. Historical company claims and every evaluation methodology were not comprehensively re-audited.
+
+All 362 prior observations, 40 model entries, original compiler metadata, three null scores, revision 01–11 snapshots and seven original charts are preserved. Revision 12 has 41 model labels and 370 observations. This is local review only: no paid API, benchmark execution, push, publication, atlas edit, inbox post or external message. Validation and review artifacts are recorded in docs/revision-12-validation.md.
+
+Validation: eight existing integrity tests and 31 focused browser checks passed. Both new charts, source filtering and desktop/mobile light/dark appearances were reviewed. Source/generated/snapshot/download JSON agree; earlier records, registry entries, snapshots and initial chart hashes are preserved. See docs/revision-12-validation.md.

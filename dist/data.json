@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "format": "codex-frontier-observatory-v1",
-  "revision": 11,
+  "revision": 12,
   "compiler": {
     "id": "codex-surface-arm",
     "harness": "codex",
@@ -509,6 +509,31 @@
       "releaseDate": "2026-12-14",
       "releaseSource": "https://api-docs.deepseek.com/news/news261214/",
       "note": "Checkpoint update announced December 14 for Web, App and API. The moving deepseek-flash alias now points to this update; the explicitly named 1017 benchmark rows remain unchanged."
+    },
+    {
+      "slug": "kimi-k3-2-flash",
+      "name": "Kimi K3.2 Flash",
+      "maker": "Moonshot AI",
+      "releaseDate": "2026-12-22",
+      "releaseSource": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "note": "Announced December 22 for Kimi Work, Code, web and app. Current official docs list the general API model kimi-k3.2-flash and the separate Kimi Code subscription route k3.2-flash. The launch deferred API access; its activation date is not established here. Open weights remain unverified. No result was collected on the four tracked Vals boards.",
+      "availabilitySource": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
+      "availabilityReadOn": "2026-12-29",
+      "availabilityEvidence": {
+        "sourceUrl": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
+        "sourceDate": null,
+        "readOn": "2026-12-29",
+        "sourceRead": true,
+        "publisher": "Moonshot AI",
+        "sourceType": "claim",
+        "note": "Current public API guide documents the model and calling method; official pricing/resource pages also describe API access. Publisher-documented availability only; no authenticated or paid request was made. The exact general API activation date and open-weight availability are not established.",
+        "supportingSources": [
+          "https://platform.kimi.com/docs/pricing/chat",
+          "https://www.kimi.com/resources/kimi-k3-2-flash-pricing",
+          "https://www.kimi.com/code/docs/en/third-party-tools/claude-code.html"
+        ]
+      },
+      "releaseDateSource": "https://www.kimi.com/en/blog/"
     }
   ],
   "records": [
@@ -10403,6 +10428,226 @@
       "note": "Selected 30B Glimmer 1.5 result only; no quantized-checkpoint or draft-model score inferred. Meta prints a bare accuracy value on the 0–100 scale, recorded as percent; setup remains separate from the Ember launch table.",
       "costUsd": null,
       "durationMinutes": null
+    },
+    {
+      "id": "rev12-moonshot-k3.2-flash-terminal-bench-4.1-kimi-k3-2-flash",
+      "model": "kimi-k3-2-flash",
+      "benchmark": "Terminal-Bench 4.1 (Moonshot K3.2 Flash table)",
+      "benchmarkVersion": "4.1",
+      "benchmarkId": "moonshot-k3.2-flash-terminal-bench-4.1",
+      "value": 60.6,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "Moonshot AI",
+      "sourceType": "claim",
+      "setting": {
+        "effort": "max",
+        "harness": "Claude Code",
+        "tools": null,
+        "passK": null,
+        "fallback": null,
+        "temperature": 1.0,
+        "topP": 0.95
+      },
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "sourceDate": "2026-12-22",
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Read directly from the publisher graphic: https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp . Bare 0–100 terminal score recorded as percent. Footer specifies max effort for all results, Claude Code and temperature/top-p for Kimi only. Rival harnesses are unstated. Publication date is supported by the official research index; run dates and task costs are not supplied.",
+      "costUsd": null,
+      "durationMinutes": null
+    },
+    {
+      "id": "rev12-moonshot-k3.2-flash-terminal-bench-4.1-deepseek-v4-1-flash-1214",
+      "model": "deepseek-v4-1-flash-1214",
+      "benchmark": "Terminal-Bench 4.1 (Moonshot K3.2 Flash table)",
+      "benchmarkVersion": "4.1",
+      "benchmarkId": "moonshot-k3.2-flash-terminal-bench-4.1",
+      "value": 61.1,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "Moonshot AI",
+      "sourceType": "rival-table",
+      "setting": {
+        "effort": "max",
+        "harness": null,
+        "tools": null,
+        "passK": null,
+        "fallback": null
+      },
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "sourceDate": "2026-12-22",
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Read directly from the publisher graphic: https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp . Bare 0–100 terminal score recorded as percent. Footer specifies max effort for all results, Claude Code and temperature/top-p for Kimi only. Rival harnesses are unstated. Publication date is supported by the official research index; run dates and task costs are not supplied.",
+      "costUsd": null,
+      "durationMinutes": null
+    },
+    {
+      "id": "rev12-moonshot-k3.2-flash-terminal-bench-4.1-gpt-6-2-sol",
+      "model": "gpt-6-2-sol",
+      "benchmark": "Terminal-Bench 4.1 (Moonshot K3.2 Flash table)",
+      "benchmarkVersion": "4.1",
+      "benchmarkId": "moonshot-k3.2-flash-terminal-bench-4.1",
+      "value": 61.5,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "Moonshot AI",
+      "sourceType": "rival-table",
+      "setting": {
+        "effort": "max",
+        "harness": null,
+        "tools": null,
+        "passK": null,
+        "fallback": null
+      },
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "sourceDate": "2026-12-22",
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Read directly from the publisher graphic: https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp . Bare 0–100 terminal score recorded as percent. Footer specifies max effort for all results, Claude Code and temperature/top-p for Kimi only. Rival harnesses are unstated. Publication date is supported by the official research index; run dates and task costs are not supplied.",
+      "costUsd": null,
+      "durationMinutes": null
+    },
+    {
+      "id": "rev12-moonshot-k3.2-flash-terminal-bench-4.1-claude-opus-5-5",
+      "model": "claude-opus-5-5",
+      "benchmark": "Terminal-Bench 4.1 (Moonshot K3.2 Flash table)",
+      "benchmarkVersion": "4.1",
+      "benchmarkId": "moonshot-k3.2-flash-terminal-bench-4.1",
+      "value": 66.4,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "Moonshot AI",
+      "sourceType": "rival-table",
+      "setting": {
+        "effort": "max",
+        "harness": null,
+        "tools": null,
+        "passK": null,
+        "fallback": null
+      },
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "sourceDate": "2026-12-22",
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Read directly from the publisher graphic: https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp . Bare 0–100 terminal score recorded as percent. Footer specifies max effort for all results, Claude Code and temperature/top-p for Kimi only. Rival harnesses are unstated. Publication date is supported by the official research index; run dates and task costs are not supplied.",
+      "costUsd": null,
+      "durationMinutes": null
+    },
+    {
+      "id": "rev12-moonshot-k3.2-flash-terminal-bench-science-0.1-kimi-k3-2-flash",
+      "model": "kimi-k3-2-flash",
+      "benchmark": "Terminal-Bench-Science 0.1 (Moonshot K3.2 Flash table)",
+      "benchmarkVersion": "0.1",
+      "benchmarkId": "moonshot-k3.2-flash-terminal-bench-science-0.1",
+      "value": 47.1,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "Moonshot AI",
+      "sourceType": "claim",
+      "setting": {
+        "effort": "max",
+        "harness": "Claude Code",
+        "tools": null,
+        "passK": null,
+        "fallback": null,
+        "temperature": 1.0,
+        "topP": 0.95
+      },
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "sourceDate": "2026-12-22",
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Read directly from the publisher graphic: https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp . Bare 0–100 terminal score recorded as percent. Footer specifies max effort for all results, Claude Code and temperature/top-p for Kimi only. Rival harnesses are unstated. Publication date is supported by the official research index; run dates and task costs are not supplied.",
+      "costUsd": null,
+      "durationMinutes": null
+    },
+    {
+      "id": "rev12-moonshot-k3.2-flash-terminal-bench-science-0.1-deepseek-v4-1-flash-1214",
+      "model": "deepseek-v4-1-flash-1214",
+      "benchmark": "Terminal-Bench-Science 0.1 (Moonshot K3.2 Flash table)",
+      "benchmarkVersion": "0.1",
+      "benchmarkId": "moonshot-k3.2-flash-terminal-bench-science-0.1",
+      "value": 46.5,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "Moonshot AI",
+      "sourceType": "rival-table",
+      "setting": {
+        "effort": "max",
+        "harness": null,
+        "tools": null,
+        "passK": null,
+        "fallback": null
+      },
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "sourceDate": "2026-12-22",
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Read directly from the publisher graphic: https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp . Bare 0–100 terminal score recorded as percent. Footer specifies max effort for all results, Claude Code and temperature/top-p for Kimi only. Rival harnesses are unstated. Publication date is supported by the official research index; run dates and task costs are not supplied.",
+      "costUsd": null,
+      "durationMinutes": null
+    },
+    {
+      "id": "rev12-moonshot-k3.2-flash-terminal-bench-science-0.1-gpt-6-2-sol",
+      "model": "gpt-6-2-sol",
+      "benchmark": "Terminal-Bench-Science 0.1 (Moonshot K3.2 Flash table)",
+      "benchmarkVersion": "0.1",
+      "benchmarkId": "moonshot-k3.2-flash-terminal-bench-science-0.1",
+      "value": 67.1,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "Moonshot AI",
+      "sourceType": "rival-table",
+      "setting": {
+        "effort": "max",
+        "harness": null,
+        "tools": null,
+        "passK": null,
+        "fallback": null
+      },
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "sourceDate": "2026-12-22",
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Read directly from the publisher graphic: https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp . Bare 0–100 terminal score recorded as percent. Footer specifies max effort for all results, Claude Code and temperature/top-p for Kimi only. Rival harnesses are unstated. Publication date is supported by the official research index; run dates and task costs are not supplied.",
+      "costUsd": null,
+      "durationMinutes": null
+    },
+    {
+      "id": "rev12-moonshot-k3.2-flash-terminal-bench-science-0.1-claude-opus-5-5",
+      "model": "claude-opus-5-5",
+      "benchmark": "Terminal-Bench-Science 0.1 (Moonshot K3.2 Flash table)",
+      "benchmarkVersion": "0.1",
+      "benchmarkId": "moonshot-k3.2-flash-terminal-bench-science-0.1",
+      "value": 63.3,
+      "unit": "percent",
+      "higherIsBetter": true,
+      "publisher": "Moonshot AI",
+      "sourceType": "rival-table",
+      "setting": {
+        "effort": "max",
+        "harness": null,
+        "tools": null,
+        "passK": null,
+        "fallback": null
+      },
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "sourceDate": "2026-12-22",
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "origin": "published",
+      "note": "Read directly from the publisher graphic: https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp . Bare 0–100 terminal score recorded as percent. Footer specifies max effort for all results, Claude Code and temperature/top-p for Kimi only. Rival harnesses are unstated. Publication date is supported by the official research index; run dates and task costs are not supplied.",
+      "costUsd": null,
+      "durationMinutes": null
     }
   ],
   "revisions": [
@@ -10552,6 +10797,21 @@
         "authorization": "Scheduled weekly local maintenance authorized by Micah. Revision 11 has no push or publication approval.",
         "scope": "Eight model labels, 45 direct Vals observations including distinct Terminal-Bench 4.1, 18 attributed lab-table values and three unscored healthcare configurations. All 299 prior observations and compiler provenance preserved."
       }
+    },
+    {
+      "revision": 12,
+      "date": "2026-12-29",
+      "reason": "December 22 Kimi K3.2 Flash announcement and subsequently documented general API access. Add one model and eight attributed launch-graphic figures; keep Moonshot claims and rival tables separate from independent results. No activation date or open weights inferred.",
+      "snapshot": "snapshots/revision-12.json",
+      "reviewer": {
+        "harness": "codex",
+        "computer": "surface-arm",
+        "model": null,
+        "readOn": "2026-12-29",
+        "previousRevision": 11,
+        "authorization": "Scheduled weekly local maintenance authorized by Micah. Revision 12 has no push or publication approval.",
+        "scope": "Kimi K3.2 Flash release and documented API availability; eight Moonshot-published terminal/science figures in two distinct setups. All 362 prior observations and compiler provenance preserved."
+      }
     }
   ],
   "independence": {
@@ -10573,10 +10833,10 @@
     "harness": "codex",
     "computer": "surface-arm",
     "model": null,
-    "readOn": "2026-12-21",
-    "previousRevision": 10,
-    "authorization": "Scheduled weekly local maintenance authorized by Micah. Revision 11 has no push or publication approval.",
-    "scope": "Eight model labels, 45 direct Vals observations including distinct Terminal-Bench 4.1, 18 attributed lab-table values and three unscored healthcare configurations. All 299 prior observations and compiler provenance preserved."
+    "readOn": "2026-12-29",
+    "previousRevision": 11,
+    "authorization": "Scheduled weekly local maintenance authorized by Micah. Revision 12 has no push or publication approval.",
+    "scope": "Kimi K3.2 Flash release and documented API availability; eight Moonshot-published terminal/science figures in two distinct setups. All 362 prior observations and compiler provenance preserved."
   },
   "benchmarkDefinitions": {
     "harvey-vals-held-out": {
@@ -10592,12 +10852,26 @@
     "hlab-vals-1.1": {
       "status": "current",
       "label": "HLAB-Vals-1.1",
-      "note": "Task resolution on the repaired 120-task holdout with updated Harvey/Vals harness. All criteria must pass; final score averages two judges. Not comparable with archived v1 or Harvey LAB-AA."
+      "note": "Task resolution on the repaired 120-task holdout with updated Harvey/Vals harness. All criteria must pass; final score averages two judges. Not comparable with archived v1 or Harvey LAB-AA.",
+      "missingModelResults": [
+        {
+          "model": "kimi-k3-2-flash",
+          "value": null,
+          "note": "No K3.2 Flash result collected from the current Vals table during the December 29 review."
+        }
+      ]
     },
     "finance-agent-v2.1-vals": {
       "status": "current",
       "label": "Finance Agent v2.1",
-      "note": "Dealbreaker-gated weighted partial credit with revised questions/rubrics, new three-model judge jury and hedging rules. Not comparable with Finance Agent v2."
+      "note": "Dealbreaker-gated weighted partial credit with revised questions/rubrics, new three-model judge jury and hedging rules. Not comparable with Finance Agent v2.",
+      "missingModelResults": [
+        {
+          "model": "kimi-k3-2-flash",
+          "value": null,
+          "note": "No K3.2 Flash result collected from the current Vals table during the December 29 review."
+        }
+      ]
     },
     "google-hydrogen-swe-sweep": {
       "status": "current",
@@ -10703,6 +10977,11 @@
           "model": "grok-4-5",
           "value": null,
           "note": "No row collected from the current v1.1.1 publisher table."
+        },
+        {
+          "model": "kimi-k3-2-flash",
+          "value": null,
+          "note": "No K3.2 Flash result collected from the current Vals table during the December 29 review."
         }
       ]
     },
@@ -10714,7 +10993,14 @@
     "terminal-bench-4.1-vals": {
       "status": "current",
       "label": "Terminal-Bench 4.1 · mini-swe-agent",
-      "note": "Vals 4.1 uses new verifiers on 66 tasks. Migrated rows regrade saved 4.0 states; later rows can be fresh runs. Individual row route is not established here. Scores average three pass@1 runs. Missing saved state keeps its 4.0 grade; compare only within this setup."
+      "note": "Vals 4.1 uses new verifiers on 66 tasks. Migrated rows regrade saved 4.0 states; later rows can be fresh runs. Individual row route is not established here. Scores average three pass@1 runs. Missing saved state keeps its 4.0 grade; compare only within this setup.",
+      "missingModelResults": [
+        {
+          "model": "kimi-k3-2-flash",
+          "value": null,
+          "note": "No K3.2 Flash result collected from the current Vals table during the December 29 review."
+        }
+      ]
     },
     "openai-6.3-terminal-bench-4.1": {
       "status": "current",
@@ -10740,6 +11026,16 @@
       "status": "current",
       "label": "Terminal-Bench 4.1-AA (Meta Glimmer 1.5 table)",
       "note": "Meta's selected 30B Glimmer result at xhigh effort. The individual harness and checkpoint variant are unspecified. This AA-labelled setup is separate from Vals; quantized variants have no collected score."
+    },
+    "moonshot-k3.2-flash-terminal-bench-4.1": {
+      "status": "current",
+      "label": "Terminal-Bench 4.1 (Moonshot K3.2 Flash table)",
+      "note": "Moonshot launch graphic, max effort. Kimi uses Claude Code; rival harnesses and tool budgets are unspecified. These are company-published results, separate from Vals, AA and other lab tables."
+    },
+    "moonshot-k3.2-flash-terminal-bench-science-0.1": {
+      "status": "current",
+      "label": "Terminal-Bench-Science 0.1 (Moonshot K3.2 Flash table)",
+      "note": "Moonshot launch graphic, max effort. Kimi uses Claude Code; rival harnesses and tool budgets are unspecified. These are company-published results, separate from Vals, AA and other lab tables."
     }
   },
   "currentComparison": [
@@ -10755,7 +11051,9 @@
     "anthropic-5.6-terminal-bench-4.1",
     "google-helium-terminal-bench-4.1-adjusted",
     "meta-ember-1.1-terminal-bench-4.1-aa",
-    "meta-glimmer-1.5-terminal-bench-4.1-aa"
+    "meta-glimmer-1.5-terminal-bench-4.1-aa",
+    "moonshot-k3.2-flash-terminal-bench-4.1",
+    "moonshot-k3.2-flash-terminal-bench-science-0.1"
   ],
   "sourceChecks": [
     {
@@ -11116,9 +11414,108 @@
       "readOn": "2026-12-21",
       "sourceRead": true,
       "note": "Read linked PDF: Google own terminal results average five Antigravity CLI trials with cheating adjustment; rivals use provider harnesses."
+    },
+    {
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "sourceDate": "2026-12-22",
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "note": "Read launch access qualifications and linked benchmark graphic directly; selected two coding rows, four tracked models per row."
+    },
+    {
+      "sourceUrl": "https://www.kimi.com/en/blog/",
+      "sourceDate": null,
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "note": "Official research index dates the K3.2 Flash announcement December 22, 2026."
+    },
+    {
+      "sourceUrl": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/83d3cb46-f214-4f02-9a2a-1e798fa53f31.webp",
+      "sourceDate": null,
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "note": "Visual browser check of top table and footer. Terminal 4.1: Kimi 60.6, DeepSeek1214 61.1, Sol6.2 61.5, Opus5.5 66.4. Science0.1: 47.1,46.5,67.1,63.3. Max effort all; Claude Code and sampling settings explicitly Kimi-only."
+    },
+    {
+      "sourceUrl": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
+      "sourceDate": null,
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "note": "Current primary guide documents kimi-k3.2-flash and pay-as-you-go API usage. Exact activation date not printed; no request executed."
+    },
+    {
+      "sourceUrl": "https://platform.kimi.com/docs/pricing/chat",
+      "sourceDate": null,
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "note": "Confirmed official API documentation lists a K3.2 Flash model guide. Token tariffs were not converted into per-task costs."
+    },
+    {
+      "sourceUrl": "https://www.kimi.com/resources/kimi-k3-2-flash-pricing",
+      "sourceDate": null,
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "note": "Read current official Chinese pricing page and FAQ stating API availability. Search snippet retained older pending wording, so the retrieved live page and API guide control this review."
+    },
+    {
+      "sourceUrl": "https://www.kimi.com/code/docs/en/third-party-tools/claude-code.html",
+      "sourceDate": null,
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "note": "Verified separate subscription Kimi Code route k3.2-flash. Everyday high-effort recommendation is not substituted for launch benchmarks' max effort."
+    },
+    {
+      "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
+      "sourceDate": "2026-12-22",
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "note": "All 24 collected scores and task costs match. No K3.2 Flash row collected. Unchanged observations keep their prior dates; board date alone is not a performance change."
+    },
+    {
+      "sourceUrl": "https://www.vals.ai/benchmarks/vibe-code-v1-1-1",
+      "sourceDate": "2026-12-22",
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "note": "All 32 collected scores and task costs match. No K3.2 Flash row collected. Unchanged observations keep their prior dates; board date alone is not a performance change."
+    },
+    {
+      "sourceUrl": "https://www.vals.ai/benchmarks/hlab",
+      "sourceDate": "2026-12-22",
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "note": "All 28 collected scores and task costs match. No K3.2 Flash row collected. Unchanged observations keep their prior dates; board date alone is not a performance change."
+    },
+    {
+      "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1",
+      "sourceDate": "2026-12-22",
+      "readOn": "2026-12-29",
+      "sourceRead": true,
+      "note": "All 28 collected scores and task costs match. No K3.2 Flash row collected. Unchanged observations keep their prior dates; board date alone is not a performance change."
     }
   ],
   "releaseUpdates": [
+    {
+      "model": "kimi-k3-2-flash",
+      "title": "Kimi K3.2 Flash",
+      "label": "December 22 release · reviewed December 29",
+      "summary": "Launch coding claims use max effort and Claude Code. Current official API docs list access; exact activation date and open weights are unverified. No independent Vals score collected.",
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "sourceLabel": "Read Moonshot launch",
+      "benchmarkId": "moonshot-k3.2-flash-terminal-bench-4.1",
+      "benchmarkLabel": "Inspect this source setup",
+      "modelFilter": "all"
+    },
+    {
+      "model": "kimi-k3-2-flash",
+      "title": "Kimi science comparison",
+      "label": "Moonshot launch table · max effort",
+      "summary": "Science 0.1 is a separate comparison: 47.1% for Kimi, 46.5% DeepSeek, 67.1% Sol and 63.3% Opus. Keep this table separate from other publishers and harnesses.",
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "sourceLabel": "Read Moonshot launch",
+      "benchmarkId": "moonshot-k3.2-flash-terminal-bench-science-0.1",
+      "benchmarkLabel": "Inspect this source setup",
+      "modelFilter": "all"
+    },
     {
       "model": "gpt-6-3-astra",
       "title": "Terminal-Bench 4.1",
