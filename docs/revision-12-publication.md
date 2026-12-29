@@ -17,3 +17,14 @@ Primary action/API references:
 - https://github.com/actions/upload-pages-artifact/blob/v4/action.yml
 - https://github.com/actions/deploy-pages/blob/v4/action.yml
 - https://docs.github.com/en/rest/actions/artifacts#list-workflow-run-artifacts
+
+
+## Verified public output
+
+The repaired workflow completed successfully: https://github.com/minerclass/frontier-codex-observatory/actions/runs/52545030002 . It deployed source commit 4823908eda66acc1f93c7dc1666b984bfacd47e6.
+
+The public site serves revision 12 with 41 model labels and 370 observations. Live index.html, data.json, atlas-submission.json and the revision-12 snapshot match the reviewed local build byte for byte. The exact raw main/data.json feed and refs/heads/main/data.json also match. Generated notes contain identical text after normalizing Windows CRLF versus Linux LF line endings.
+
+Twelve focused live browser checks passed, including both Moonshot comparison rows, source-type filters, the missing independent Kimi result, embedded/feed agreement and mobile width. Desktop and mobile screenshots were visually inspected. No uncaught page errors were observed. The existing favicon 404 is unrelated to the published content.
+
+The local machine-readable verification receipt is ignored output/weekly-review-2026-12-29/publication-verification.json; screenshots are ignored output/playwright/publication12-*.png. Earlier local validation remains in docs/revision-12-validation.md. The Atlas source feed is verified; the Atlas comparison interface and other harnesses were not edited or reviewed during publication.
