@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -17,6 +18,8 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    env:
+      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -34,7 +37,45 @@ jobs:
       - name: Upload the public site
         uses: actions/upload-pages-artifact@v4
         with:
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
           path: dist
+      - name: Wait for the uploaded Pages artifact
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import time
+          from urllib.request import Request, urlopen
+
+          name = os.environ["PAGES_ARTIFACT_NAME"]
+          endpoint = (
+              f'{os.environ["GITHUB_API_URL"]}/repos/{os.environ["GITHUB_REPOSITORY"]}'
+              f'/actions/runs/{os.environ["GITHUB_RUN_ID"]}/artifacts?per_page=100'
+          )
+          request = Request(endpoint, headers={
+              "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+              "Accept": "application/vnd.github+json",
+              "X-GitHub-Api-Version": "2026-03-10",
+          })
+          for attempt in range(12):
+              with urlopen(request, timeout=10) as response:
+                  artifacts = json.load(response)["artifacts"]
+              matches = [a for a in artifacts if a["name"] == name and not a["expired"]]
+              if len(matches) == 1:
+                  print(f"Ready: {name} (artifact {matches[0]['id']})")
+                  break
+              if len(matches) > 1:
+                  raise SystemExit("More than one artifact matched this deployment attempt.")
+              if attempt < 11:
+                  time.sleep(5)
+          else:
+              raise SystemExit("Uploaded Pages artifact did not become visible in time.")
+          PY
       - name: Publish GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
